@@ -1,0 +1,1 @@
+Welcome to the Hash-Algorithm-Identifier wiki!
