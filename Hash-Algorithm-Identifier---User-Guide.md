@@ -18,7 +18,7 @@ https://code.google.com/p/hash-identifier/
 
 But the code isn't very efficient and has a huge if-else-if and method construct which is repetitive and this makes the code redundant.
 
-Here's my version of HashIdentifier. (# of lines of code : 129)
+Here's my version of HashIdentifier. (# of lines of code : 137)
 
 ### Screenshot
 
