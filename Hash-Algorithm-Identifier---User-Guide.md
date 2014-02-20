@@ -18,17 +18,15 @@ https://code.google.com/p/hash-identifier/
 
 But the code isn't very efficient and has a huge if-else-if and method construct which is repetitive and this makes the code redundant.
 
-Here's my version of HashIdentifier. (# of lines of code : 116)
+Here's my version of HashIdentifier. (# of lines of code : 129)
 
 ### Screenshot
 
-![hash-identifier](http://i.imgur.com/zQvuSH2.png?1)
+![hash-identifier](http://i.imgur.com/Ewre6ve.png?1)
 
-
-The style nd design of the code has been kept same as the original hash-identifier in the Google-code project link given above.
+The style and design of the code has been kept same as the original hash-identifier in the Google-code project link given above.
 
 ### How to Use ?
-
 To use this simply run (The app will start):-
 
 `python HashIdentifier.py`
@@ -39,9 +37,7 @@ To make it executable as well run :-
 
 and then starting it by executing (One's the executable is made you can start it by typing the following text only):- 
 
-
 `./HashIdentifier.py`
-
 
 If you don't understand the steps above then don't worry. In the github repository posted you will find a file named start.sh, just execute it and it will start running.
 
@@ -59,86 +55,113 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 
 **Encryption formats supported** :- 78 Hashes (Listed below)
 
-
+* Adler32
 * Blowfish(Eggdrop)
 * Blowfish(OpenBSD)
+* CRC-16
+* CRC-16-CCITT
+* CRC-32
+* CRC-32B
+* CRC-96(ZIP)
+* DES(Oracle)
 * DES(Unix)
-* MD5(Unix)
-* MD5(APR)
-* MD5(MyBB)
-* MD5(Joomla)
-* MD5(Wordpress)
-* MD5(phpBB3)
-* MD5(Cisco PIX)
-* MD5(osCommerce)
-* MD5(Palshop)
-* Lineage II C4
-* RIPEMD-320
-* RIPEMD-320(HMAC)
-* SHA-1(Django)
-* SHA-512(Drupal)
-* SHA-256(Django)
-* SHA-384(Django)
-* SHA-256(Unix)
-* SHA-512(Unix)
-* SHA-384
-* SHA-512
-* SSHA-1
-* MySQL 5.x
-* MySQL3.x
+* Domain Cached Credentials 2(DCC2)
+* Domain Cached Credentials(DCC)
+* FCS-16
+* FNV-164
+* FNV-32
+* GHash-32-3
+* GHash-32-5
+* GOST R 34.11-94
+* HAVAL-128
+* HAVAL-128(HMAC)
+* HAVAL-160
+* HAVAL-192
+* HAVAL-224
+* HAVAL-256
+* Joaat
+* Keccak-224
+* Keccak-256
 * LM
-* SAM(LM_Hash:NT_Hash)
+* Lineage II C4
+* Lotus Domino
+* MD2
+* MD4
+* MD5
+* MD5(APR)
+* MD5(Cisco PIX)
+* MD5(HMAC(Wordpress))
+* MD5(HMAC)
+* MD5(IP.Board)
+* MD5(Joomla)
+* MD5(MyBB)
+* MD5(Palshop)
+* MD5(Unix)
+* MD5(Wordpress)
+* MD5(osCommerce)
+* MD5(phpBB3)
 * MSSQL(2000)
 * MSSQL(2005)
 * MSSQL(2008)
-* HAVAL-160
-* TIGER-160
-* TIGER-160(HMAC)
-* SHA-1
-* RIPEMD-160
-* RIPEMD-160(HMAC)
-* SHA-1(MaNGOS)
-* SHA-1(MaNGOS2)
+* MySQL 3.x
 * MySQL 4.x
-* HAVAL-256
-* SHA-256
-* GOST R 34.11-94
-* Snefru-256
-* RIPEMD-256
-* RipeMD-256(HMAC)
-* HAVAL-192
-* Tiger-192
-* TIGER-192(HMAC)
-* HAVAL-224
-* SHA-224
-* SHA-224(HMAC)
-* Adler32
-* CRC-32
-* CRC-32B
-* GHash-32-3
-* GHash-32-5
-* XOR-32
-* CRC-16-CCITT
-* CRC-16
-* FCS-16
-* Tiger-128
-* Tiger-128(HMAC)
+* MySQL 5.x
 * NTLM
-* Domain Cached Credentials(DCC)
-* Domain Cached Credentials 2(DCC2)
 * RAdmin v2.x
-* MD4
-* MD2
-* MD5(HMAC(Wordpress))
-* MD5(HMAC)
-* MD5
-* Snefru-128
-* Snefru-128(HMAC)
 * RIPEMD-128
 * RIPEMD-128(HMAC)
-* HAVAL-128
-* HAVAL-128(HMAC)
+* RIPEMD-160
+* RIPEMD-160(HMAC)
+* RIPEMD-256
+* RIPEMD-256(HMAC)
+* RIPEMD-320
+* RIPEMD-320(HMAC)
+* SALSA-10
+* SALSA-20
+* SAM(LM_Hash:NT_Hash)
+* SHA-1
+* SHA-1(Django)
+* SHA-1(MaNGOS)
+* SHA-1(MaNGOS2)
+* SHA-224
+* SHA-224(HMAC)
+* SHA-256
+* SHA-256(Django)
+* SHA-256(Unix)
+* SHA-384
+* SHA-384(Django)
+* SHA-512
+* SHA-512(Drupal)
+* SHA-512(Unix)
+* SHA3-384
+* SHA3-512
+* SSHA-1
+* Skein-1024
+* Skein-1024(384)
+* Skein-1024(512)
+* Skein-256
+* Skein-256(128)
+* Skein-256(160)
+* Skein-256(224)
+* Skein-512
+* Skein-512(128)
+* Skein-512(160)
+* Skein-512(224)
+* Skein-512(256)
+* Skein-512(384)
+* Snefru-128
+* Snefru-128(HMAC)
+* Snefru-256
+* TIGER-160
+* TIGER-160(HMAC)
+* TIGER-192(HMAC)
+* Tiger-128
+* Tiger-128(HMAC)
+* Tiger-192
+* VNC
+* Whirlpool
+* XOR-32
 
-#### No. of Hashes it can Identify : 78
+#### No. of Hashes it can Identify : 106
 
 This Tool will be updated soon to support several other Hashes. Suggestion and feedback are welcome.
