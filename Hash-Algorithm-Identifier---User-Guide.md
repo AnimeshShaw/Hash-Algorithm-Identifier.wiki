@@ -7,7 +7,6 @@ A python tool to identify different Hash Function Algorithms.
 
 http://psychocoderhc.github.io/Hash-Algorithm-Identifier
 
-
 This is my first python tool. Its a Hash Identifier which can be used to identify the login hash or cookie hash, password hash etc. This tool can detect the algorithm used to store the password in a database in hash form, of various forums like MyBB, phpBB3, Drupal, Joomla, wordpress etc.
 
 If you don't know what a Hash Function is then I recommend you to reading about it here :- http://en.wikipedia.org/wiki/Hash_function
@@ -18,7 +17,7 @@ https://code.google.com/p/hash-identifier/
 
 But the code isn't very efficient and has a huge if-else-if and method construct which is repetitive and this makes the code redundant.
 
-Here's my version of HashIdentifier. (# of lines of code : 137)
+Here's my version of HashIdentifier. (# of lines of code : 156)
 
 ### Screenshot
 
@@ -53,23 +52,35 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 
 #### Specifications :- 
 
-**Encryption formats supported** :- 78 Hashes (Listed below)
+**Encryption formats supported** :- 144 Hashes (Listed below)
 
 * Adler32
+* Apache MD5
+* Blowfish crypt
 * Blowfish(Eggdrop)
 * Blowfish(OpenBSD)
 * CRC-16
 * CRC-16-CCITT
 * CRC-32
 * CRC-32B
+* CRC-64
 * CRC-96(ZIP)
+* Cisco IOS SHA256
+* Cisco-IOS MD5
+* DES crypt
+* DES hash(Traditional)
 * DES(Oracle)
 * DES(Unix)
 * Domain Cached Credentials 2(DCC2)
 * Domain Cached Credentials(DCC)
+* ELF-32
 * FCS-16
+* FCS-32
 * FNV-164
 * FNV-32
+* Fletcher-32
+* Fortigate (FortiOS)
+* FreeBSD MD5
 * GHash-32-3
 * GHash-32-5
 * GOST R 34.11-94
@@ -82,13 +93,19 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * Joaat
 * Keccak-224
 * Keccak-256
+* Keccak-512
 * LM
 * Lineage II C4
 * Lotus Domino
 * MD2
+* MD2(HMAC)
 * MD4
+* MD4(HMAC)
 * MD5
+* MD5 apache crypt
+* MD5 crypt
 * MD5(APR)
+* MD5(Chap)
 * MD5(Cisco PIX)
 * MD5(HMAC(Wordpress))
 * MD5(HMAC)
@@ -98,15 +115,21 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * MD5(Palshop)
 * MD5(Unix)
 * MD5(Wordpress)
+* MD5(ZipMonster)
 * MD5(osCommerce)
 * MD5(phpBB3)
+* MSCASH2
 * MSSQL(2000)
 * MSSQL(2005)
 * MSSQL(2008)
+* Minecraft(Authme)
 * MySQL 3.x
 * MySQL 4.x
 * MySQL 5.x
+* NSLDAP
+* NT crypt
 * NTLM
+* Netscape LDAP SHA
 * RAdmin v2.x
 * RIPEMD-128
 * RIPEMD-128(HMAC)
@@ -120,18 +143,28 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * SALSA-20
 * SAM(LM_Hash:NT_Hash)
 * SHA-1
+* SHA-1 crypt
 * SHA-1(Django)
+* SHA-1(Hex)
+* SHA-1(LDAP) Base64
+* SHA-1(LDAP) Base64 + salt
 * SHA-1(MaNGOS)
 * SHA-1(MaNGOS2)
+* SHA-1(Oracle)
 * SHA-224
 * SHA-224(HMAC)
 * SHA-256
+* SHA-256 crypt
 * SHA-256(Django)
+* SHA-256(HMAC)
 * SHA-256(Unix)
+* SHA-3(Keccak)
 * SHA-384
 * SHA-384(Django)
 * SHA-512
+* SHA-512 crypt
 * SHA-512(Drupal)
+* SHA-512(HMAC)
 * SHA-512(Unix)
 * SHA3-384
 * SHA3-512
@@ -152,6 +185,7 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * Snefru-128
 * Snefru-128(HMAC)
 * Snefru-256
+* Snefru-256(HMAC)
 * TIGER-160
 * TIGER-160(HMAC)
 * TIGER-192(HMAC)
@@ -161,7 +195,9 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * VNC
 * Whirlpool
 * XOR-32
+* substr(md5($pass),0,16)
+* substr(md5($pass),16,16)
 
-#### No. of Hashes it can Identify : 106
+#### No. of Hashes it can Identify : 144
 
 This Tool will be updated soon to support several other Hashes. Suggestion and feedback are welcome.
