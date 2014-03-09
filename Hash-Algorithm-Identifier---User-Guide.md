@@ -198,6 +198,6 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 * substr(md5($pass),0,16)
 * substr(md5($pass),16,16)
 
-#### No. of Hashes it can Identify : 144
+#### No. of Hashes it can Identify : 160+
 
 This Tool will be updated soon to support several other Hashes. Suggestion and feedback are welcome.
