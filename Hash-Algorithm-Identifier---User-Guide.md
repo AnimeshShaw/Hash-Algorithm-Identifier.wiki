@@ -21,7 +21,7 @@ Here's my version of HashIdentifier. (# of lines of code : 156)
 
 ### Screenshot
 
-![hash-identifier](http://i.imgur.com/Ewre6ve.png?1)
+![hash-identifier](http://i.imgur.com/yuiiCFV.png)
 
 The style and design of the code has been kept same as the original hash-identifier in the Google-code project link given above.
 
@@ -52,7 +52,7 @@ To understand the regex expressions used in the code, [VISIT THIS SITE] (http://
 
 #### Specifications :- 
 
-**Encryption formats supported** :- 144 Hashes (Listed below)
+**Encryption formats supported** :- 160+ Hashes (Listed below)
 
 * Adler32
 * Apache MD5
