@@ -5,7 +5,7 @@ A python tool to identify different Hash Function Algorithms.
 
 ### Project site
 
-http://psychocoderhc.github.io/Hash-Algorithm-Identifier
+http://animeshshaw.github.io/Hash-Algorithm-Identifier
 
 This is my first python tool. Its a Hash Identifier which can be used to identify the login hash or cookie hash, password hash etc. This tool can detect the algorithm used to store the password in a database in hash form, of various forums like MyBB, phpBB3, Drupal, Joomla, wordpress etc.
 
